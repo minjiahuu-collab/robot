@@ -80,7 +80,7 @@ def generate_launch_description():
     # 4) teleop.html 静态网页服务
     http_server = ExecuteProcess(
         cmd=['python3', '-m', 'http.server', '8000'],
-        cwd=os.path.expanduser('~/dev_ws/web'),
+        cwd=os.path.join(get_package_share_directory(package_name), 'web'),
         output='screen',
         condition=IfCondition(web),
     )
