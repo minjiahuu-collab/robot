@@ -867,135 +867,135 @@
       <pose>-1.75981 -3.67439 -2e-06 -7e-06 -4e-06 0.000199</pose>
     </model>
     <state world_name='default'>
-      <sim_time>799 238000000</sim_time>
-      <real_time>816 231441913</real_time>
-      <wall_time>1793690190 596206303</wall_time>
-      <iterations>799238</iterations>
+      <sim_time>2309 887000000</sim_time>
+      <real_time>272 981796838</real_time>
+      <wall_time>1796876612 369311979</wall_time>
+      <iterations>266916</iterations>
       <model name='Construction Barrel'>
-        <pose>-4.90481 -0.20202 0 0 -0 0.000206</pose>
+        <pose>-4.90482 -0.202134 -2e-06 5e-06 -7e-06 0.000245</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-4.90481 -0.20202 0 0 -0 0.000206</pose>
+          <pose>-4.90482 -0.202134 -2e-06 5e-06 -7e-06 0.000245</pose>
           <velocity>0 0 0 0 -0 0</velocity>
-          <acceleration>1.82217 3.18779 -1.84166 1.45434 -1.41723 3.13868</acceleration>
-          <wrench>911.085 1593.89 -920.832 0 -0 0</wrench>
+          <acceleration>-0.549762 -2.59765 -3.01595 0.210931 -1.37443 -4.4e-05</acceleration>
+          <wrench>-274.881 -1298.82 -1507.97 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Barrel_0'>
-        <pose>-7.51285 4.35775 1e-06 3e-06 2e-06 0.000194</pose>
+        <pose>-1.96174 5.67161 -0 7e-06 -1e-06 0.000373</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-7.51285 4.35775 1e-06 3e-06 2e-06 0.000194</pose>
+          <pose>-1.96174 5.67161 -0 7e-06 -1e-06 0.000373</pose>
           <velocity>0 0 0 0 -0 0</velocity>
-          <acceleration>1.28097 5.87823 1.67559 0.921698 -0.084645 3.06463</acceleration>
-          <wrench>640.487 2939.12 837.797 0 -0 0</wrench>
+          <acceleration>-0.308596 -2.91418 19.0754 1.00227 -0.77149 -1e-06</acceleration>
+          <wrench>-154.298 -1457.09 9537.68 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Barrel_clone'>
-        <pose>-4.01528 3.30576 -1e-06 -1e-06 3e-06 0.000197</pose>
+        <pose>-2.90243 3.0784 0 0 -0 0.000279</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-4.01528 3.30576 -1e-06 -1e-06 3e-06 0.000197</pose>
+          <pose>-2.90243 3.0784 0 0 -0 0.000279</pose>
           <velocity>0 0 0 0 -0 0</velocity>
-          <acceleration>2.26288 3.46014 -1.86904 -2.37292 -0.624799 -0.001114</acceleration>
-          <wrench>1131.44 1730.07 -934.518 0 -0 0</wrench>
+          <acceleration>-0.756434 3.31364 0.523074 1.1304 -1.23594 -3.13035</acceleration>
+          <wrench>-378.217 1656.82 261.537 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Barrel_clone_0'>
-        <pose>-1.75981 -3.6744 0 0 -0 0.0002</pose>
+        <pose>-1.30033 -6.09596 -1e-06 2e-06 -5e-06 0.000276</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-1.75981 -3.6744 0 0 -0 0.0002</pose>
+          <pose>-1.30033 -6.09596 -1e-06 2e-06 -5e-06 0.000276</pose>
           <velocity>0 0 0 0 -0 0</velocity>
-          <acceleration>-3.39656 -0.43464 -0.546774 -2.05501 -0.933444 3.14157</acceleration>
-          <wrench>-1698.28 -217.32 -273.387 0 -0 0</wrench>
+          <acceleration>-1.79226 -1.86087 -1.83823 1.51058 1.33904 -3.14159</acceleration>
+          <wrench>-896.132 -930.436 -919.115 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone'>
-        <pose>-0.829017 -0.766956 -1e-05 0 -0 0</pose>
+        <pose>0.208032 -1.7908 -0 0 1e-06 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-0.829017 -0.766956 -1e-05 0 -0 0</pose>
+          <pose>0.208032 -1.7908 -0 0 1e-06 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone'>
-        <pose>-1.76361 1.8901 -9e-06 1e-06 1e-06 0</pose>
+        <pose>-1.24706 1.8901 -3e-06 0 1e-06 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>-1.76361 1.8901 -9e-06 1e-06 1e-06 0</pose>
+          <pose>-1.24706 1.8901 -3e-06 0 1e-06 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_0'>
-        <pose>1.54781 -0.355721 -9e-06 1e-06 -0 0</pose>
+        <pose>6.15549 -0.355721 -9e-06 1e-06 1e-06 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.54781 -0.355721 -9e-06 1e-06 -0 0</pose>
+          <pose>6.15549 -0.355721 -9e-06 1e-06 1e-06 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_1'>
-        <pose>1.34365 -1.19203 -1e-05 0 1e-06 0</pose>
+        <pose>4.3767 -1.19203 -9e-06 1e-06 1e-06 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.34365 -1.19203 -1e-05 0 1e-06 0</pose>
+          <pose>4.3767 -1.19203 -9e-06 1e-06 1e-06 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_2'>
-        <pose>1.35752 -1.92524 -8e-06 0 -1e-06 0</pose>
+        <pose>4.36669 -1.92524 -1e-06 1e-06 -0 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.35752 -1.92524 -8e-06 0 -1e-06 0</pose>
+          <pose>4.36669 -1.92524 -1e-06 1e-06 -0 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_3'>
-        <pose>1.4354 -2.73769 -1e-05 1e-06 -0 0</pose>
+        <pose>4.32084 -2.73769 -0 0 1e-06 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.4354 -2.73769 -1e-05 1e-06 -0 0</pose>
+          <pose>4.32084 -2.73769 -0 0 1e-06 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_3_clone'>
-        <pose>0.391954 -3.31814 -1e-05 1e-06 -0 0</pose>
+        <pose>1.46153 -5.88429 -0 0 -0 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>0.391954 -3.31814 -1e-05 1e-06 -0 0</pose>
+          <pose>1.46153 -5.88429 -0 0 -0 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_3_clone_clone'>
-        <pose>1.19744 -3.43911 -7e-06 -0 -0 -0</pose>
+        <pose>4.77264 -5.38156 -0 0 -0 0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.19744 -3.43911 -7e-06 -0 -0 -0</pose>
+          <pose>4.77264 -5.38156 -0 0 -0 0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
         </link>
       </model>
       <model name='Construction Cone_clone_4'>
-        <pose>1.06528 3.15736 -0 -1e-06 -0 -0</pose>
+        <pose>1.06528 3.15736 -9e-06 -0 -0 -0</pose>
         <scale>1 1 1</scale>
         <link name='link'>
-          <pose>1.06528 3.15736 -0 -1e-06 -0 -0</pose>
+          <pose>1.06528 3.15736 -9e-06 -0 -0 -0</pose>
           <velocity>0 0 0 0 -0 0</velocity>
           <acceleration>0 0 -9.8 0 -0 0</acceleration>
           <wrench>0 0 -9.8 0 -0 0</wrench>
@@ -1042,25 +1042,25 @@
         </link>
       </model>
       <model name='my_bot'>
-        <pose>0.026439 0.000118 0.050001 -0 1.9e-05 0.007606</pose>
+        <pose>0.131018 -0.121084 0.032998 -1.4e-05 1.6e-05 0.072548</pose>
         <scale>1 1 1</scale>
         <link name='base_link'>
-          <pose>0.026439 0.000118 0.050001 -0 1.9e-05 0.007606</pose>
-          <velocity>0.000232 1e-05 -5.8e-05 -3.7e-05 0.013773 -4.3e-05</velocity>
-          <acceleration>2.1134 0.020374 -1.82787 -0.037196 1.30012 -0.099041</acceleration>
-          <wrench>1.26804 0.012224 -1.09672 0 -0 0</wrench>
+          <pose>0.131018 -0.121084 0.032998 -1.4e-05 1.6e-05 0.072548</pose>
+          <velocity>-0.00172 -0.001183 0.001067 -0.036152 0.015445 0.008754</velocity>
+          <acceleration>0.227172 1.89529 4.77351 0.918721 -1.18716 2.79881</acceleration>
+          <wrench>0.138575 1.15613 2.91184 0 -0 0</wrench>
         </link>
         <link name='left_wheel'>
-          <pose>0.025108 0.175113 0.050001 -1.57084 -0.472402 0.007622</pose>
-          <velocity>0.000367 -7e-06 -2.2e-05 0.000252 0.008845 -0.003461</velocity>
-          <acceleration>0.719711 -0.012571 -0.039853 -2.82709 -1.0631 -1.59245</acceleration>
-          <wrench>0.071971 -0.001257 -0.003985 0 -0 0</wrench>
+          <pose>0.120726 0.020541 0.032996 1.5711 0.755923 -3.06884</pose>
+          <velocity>-0.002964 -0.000766 -0.003946 0.016439 -0.016875 0.008787</velocity>
+          <acceleration>-3.7655 -1.88947 -7.83979 -0.864195 -1.42907 1.75654</acceleration>
+          <wrench>-0.188275 -0.094473 -0.391989 0 -0 0</wrench>
         </link>
         <link name='right_wheel'>
-          <pose>0.02777 -0.174876 0.050001 1.57083 -0.471201 0.00759</pose>
-          <velocity>0.000363 1.1e-05 -2.1e-05 -0.000355 0.008817 0.003567</velocity>
-          <acceleration>0.712929 0.026909 -0.041735 2.59501 -1.01666 1.83867</acceleration>
-          <wrench>0.071293 0.002691 -0.004173 0 -0 0</wrench>
+          <pose>0.141311 -0.262708 0.033 1.57112 -0.728468 0.072333</pose>
+          <velocity>-0.000536 -0.000605 0.006101 0.016617 -0.016256 0.008716</velocity>
+          <acceleration>-0.304771 -1.6533 12.1295 -0.668397 -1.05265 1.63884</acceleration>
+          <wrench>-0.015239 -0.082665 0.606475 0 -0 0</wrench>
         </link>
       </model>
       <light name='sun'>
@@ -1069,10 +1069,410 @@
     </state>
     <gui fullscreen='0'>
       <camera name='user_camera'>
-        <pose>18.4018 -19.1107 14.4854 0 0.275643 2.3562</pose>
+        <pose>-30.1473 -20.6833 19.2619 0 0.401797 0.450433</pose>
         <view_controller>orbit</view_controller>
         <projection_type>perspective</projection_type>
       </camera>
     </gui>
+    <model name='my_bot'>
+      <link name='base_link'>
+        <inertial>
+          <pose>-0.073197 0 0.070115 0 -0 0</pose>
+          <mass>0.61</mass>
+          <inertia>
+            <ixx>0.00420292</ixx>
+            <ixy>0</ixy>
+            <ixz>0.000365926</ixz>
+            <iyy>0.00579365</iyy>
+            <iyz>0</iyz>
+            <izz>0.00671821</izz>
+          </inertia>
+        </inertial>
+        <collision name='base_link_fixed_joint_lump__chassis_collision'>
+          <pose>-0.0635 0 0.055 0 -0 0</pose>
+          <geometry>
+            <box>
+              <size>0.303 0.245 0.13</size>
+            </box>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+              <torsional>
+                <ode/>
+              </torsional>
+            </friction>
+            <bounce/>
+          </surface>
+          <max_contacts>10</max_contacts>
+        </collision>
+        <collision name='base_link_fixed_joint_lump__caster_wheel_collision_1'>
+          <pose>-0.14 0 -0.023 0 -0 0</pose>
+          <geometry>
+            <sphere>
+              <radius>0.01</radius>
+            </sphere>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.001</mu>
+                <mu2>0.001</mu2>
+              </ode>
+              <torsional>
+                <ode/>
+              </torsional>
+            </friction>
+            <bounce/>
+          </surface>
+          <max_contacts>10</max_contacts>
+        </collision>
+        <collision name='base_link_fixed_joint_lump__laser_frame_collision_2'>
+          <pose>-0.115 0 0.155 0 -0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.04</length>
+              <radius>0.05</radius>
+            </cylinder>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+              <torsional>
+                <ode/>
+              </torsional>
+            </friction>
+            <bounce/>
+          </surface>
+          <max_contacts>10</max_contacts>
+        </collision>
+        <visual name='base_link_fixed_joint_lump__chassis_visual'>
+          <pose>-0.0635 0 0.055 0 -0 0</pose>
+          <geometry>
+            <box>
+              <size>0.303 0.245 0.13</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Orange</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__camera_link_visual_1'>
+          <pose>0.061 0 0.165 0 0.18 0</pose>
+          <geometry>
+            <box>
+              <size>0.01 0.03 0.03</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Black</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__camera_link_visual_2'>
+          <pose>0.052049 0 0.115808 0 0.18 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.1</length>
+              <radius>0.002</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Black</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__caster_wheel_visual_3'>
+          <pose>-0.14 0 -0.023 0 -0 0</pose>
+          <geometry>
+            <sphere>
+              <radius>0.01</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/White</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__face_link_visual_4'>
+          <pose>0.088 0.05 0.065 3.14159 1.57079 3.14159</pose>
+          <geometry>
+            <cylinder>
+              <length>0.002</length>
+              <radius>0.01</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Black</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__face_link_visual_5'>
+          <pose>0.088 -0.05 0.065 3.14159 1.57079 3.14159</pose>
+          <geometry>
+            <cylinder>
+              <length>0.002</length>
+              <radius>0.01</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Black</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__face_link_visual_6'>
+          <pose>0.077 0 0.055 0 1.5 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.02</length>
+              <radius>0.05</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Black</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__laser_frame_visual_7'>
+          <pose>-0.115 0 0.155 0 -0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.04</length>
+              <radius>0.05</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Red</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <sensor name='camera' type='camera'>
+          <visualize>1</visualize>
+          <update_rate>10</update_rate>
+          <camera>
+            <horizontal_fov>1.089</horizontal_fov>
+            <image>
+              <format>R8G8B8</format>
+              <width>640</width>
+              <height>480</height>
+            </image>
+            <clip>
+              <near>0.05</near>
+              <far>8</far>
+            </clip>
+          </camera>
+          <plugin name='camera_controller' filename='libgazebo_ros_camera.so'>
+            <frame_name>camera_link_optical</frame_name>
+          </plugin>
+          <pose>0.061 0 0.165 0 0.18 0</pose>
+        </sensor>
+        <sensor name='laser' type='ray'>
+          <visualize>1</visualize>
+          <update_rate>10</update_rate>
+          <ray>
+            <scan>
+              <horizontal>
+                <samples>360</samples>
+                <resolution>1</resolution>
+                <min_angle>-3.14</min_angle>
+                <max_angle>3.14</max_angle>
+              </horizontal>
+              <vertical>
+                <samples>1</samples>
+                <min_angle>0</min_angle>
+                <max_angle>0</max_angle>
+              </vertical>
+            </scan>
+            <range>
+              <min>0.3</min>
+              <max>12</max>
+              <resolution>0.01</resolution>
+            </range>
+          </ray>
+          <plugin name='laser_controller' filename='libgazebo_ros_ray_sensor.so'>
+            <ros>
+              <argument>~/out:=scan</argument>
+            </ros>
+            <output_type>sensor_msgs/LaserScan</output_type>
+            <frame_name>laser_frame</frame_name>
+          </plugin>
+          <pose>-0.115 0 0.155 0 -0 0</pose>
+        </sensor>
+        <self_collide>0</self_collide>
+        <enable_wind>0</enable_wind>
+        <kinematic>0</kinematic>
+      </link>
+      <joint name='left_wheel_joint' type='revolute'>
+        <pose relative_to='base_link'>0 0.142 0 -1.5708 0 0</pose>
+        <parent>base_link</parent>
+        <child>left_wheel</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1e+16</lower>
+            <upper>1e+16</upper>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='left_wheel'>
+        <pose relative_to='left_wheel_joint'>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.05</mass>
+          <inertia>
+            <ixx>1.64292e-05</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1.64292e-05</iyy>
+            <iyz>0</iyz>
+            <izz>2.7225e-05</izz>
+          </inertia>
+        </inertial>
+        <collision name='left_wheel_collision'>
+          <pose>0 0 0 0 -0 0</pose>
+          <geometry>
+            <sphere>
+              <radius>0.033</radius>
+            </sphere>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+              <torsional>
+                <ode/>
+              </torsional>
+            </friction>
+            <bounce/>
+          </surface>
+          <max_contacts>10</max_contacts>
+        </collision>
+        <visual name='left_wheel_visual'>
+          <pose>0 0 0 0 -0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.026</length>
+              <radius>0.033</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Blue</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <self_collide>0</self_collide>
+        <enable_wind>0</enable_wind>
+        <kinematic>0</kinematic>
+      </link>
+      <joint name='right_wheel_joint' type='revolute'>
+        <pose relative_to='base_link'>0 -0.142 0 1.5708 -0 0</pose>
+        <parent>base_link</parent>
+        <child>right_wheel</child>
+        <axis>
+          <xyz>0 0 -1</xyz>
+          <limit>
+            <lower>-1e+16</lower>
+            <upper>1e+16</upper>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='right_wheel'>
+        <pose relative_to='right_wheel_joint'>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.05</mass>
+          <inertia>
+            <ixx>1.64292e-05</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1.64292e-05</iyy>
+            <iyz>0</iyz>
+            <izz>2.7225e-05</izz>
+          </inertia>
+        </inertial>
+        <collision name='right_wheel_collision'>
+          <pose>0 0 0 0 -0 0</pose>
+          <geometry>
+            <sphere>
+              <radius>0.033</radius>
+            </sphere>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+              <torsional>
+                <ode/>
+              </torsional>
+            </friction>
+            <bounce/>
+          </surface>
+          <max_contacts>10</max_contacts>
+        </collision>
+        <visual name='right_wheel_visual'>
+          <pose>0 0 0 0 -0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.026</length>
+              <radius>0.033</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Blue</name>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+            </script>
+          </material>
+        </visual>
+        <self_collide>0</self_collide>
+        <enable_wind>0</enable_wind>
+        <kinematic>0</kinematic>
+      </link>
+      <static>0</static>
+      <plugin name='gazebo_ros2_control' filename='libgazebo_ros2_control.so'>
+        <parameters>/home/huminjia/dev_ws/install/robot/share/robot/config/my_controllers.yaml</parameters>
+      </plugin>
+      <pose>0 0 0 0 -0 0</pose>
+    </model>
   </world>
 </sdf>
