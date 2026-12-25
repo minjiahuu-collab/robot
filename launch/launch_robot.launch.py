@@ -59,7 +59,10 @@ def generate_launch_description():
         package="controller_manager",
         executable="ros2_control_node",
         parameters=[{'robot_description': robot_description}, controller_params_file],
-        remappings=[('/diff_cont/cmd_vel_unstamped', '/cmd_vel')]
+        remappings=[
+            ('/diff_cont/cmd_vel_unstamped', '/cmd_vel'),
+            ('/diff_cont/odom', '/odom'), 
+        ]
     )
 
     delayed_controller_manager = TimerAction(
